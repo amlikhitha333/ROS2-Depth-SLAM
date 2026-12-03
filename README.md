@@ -1,11 +1,15 @@
 <div align="center">
 
-![SENTINEL-SLAM](ss1.jpg)
+![ROS2-Depth-SLAM](ss1.jpg)
 
-# 🕷️ SENTINEL-SLAM
+# 🕷️ ROS2-Depth-SLAM
 
 ### A LiDAR-mapping robot that also sees depth through a plain webcam.
 **No LiDAR needed for that part.**
+
+<sub>Robot codename: SENTINEL</sub>
+
+[Why](#-why-this-exists) · [Get the code](#-get-the-code) · [Hardware](#-hardware-components) · [Run](#-running-it) · [Credits](#-credits)
 
 ![ROS 2](https://img.shields.io/badge/ROS_2-0a0a0c?style=for-the-badge&logo=ros&logoColor=white)
 ![Nav2](https://img.shields.io/badge/NAV2-C6FF00?style=for-the-badge&labelColor=0a0a0c)
@@ -95,6 +99,17 @@ flowchart LR
 | Streaming | Flask |
 | Hardware | Raspberry Pi 4, Arduino Nano, L298N motor driver |
 
+## 📥 Get the code
+
+```bash
+git clone https://github.com/amlikhitha333/ROS2-Depth-SLAM.git ~/sentinel_slam_ws
+cd ~/sentinel_slam_ws
+source /opt/ros/jazzy/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+```
+
+Replace `jazzy` with the ROS 2 distro installed on your Pi.
 ## 🚀 Running it
 
 **1. On the Pi: start the camera stream**
@@ -137,6 +152,8 @@ distance. It's great for "is this closer than that," not for "this is exactly
 1.4 meters away."
 
 ## 🙏 Credits
+
+Maintained by **A M Likhitha**. Developed with **Deepak K** and our team.
 
 Chassis URDF and mesh files adapted from
 [ROBOTIS TurtleBot3](https://github.com/ROBOTIS-GIT/turtlebot3)
